@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(98% 0.005 300);
+  --color-foreground: oklch(20% 0.02 300);
+
+  --color-card: oklch(100% 0 0);
+  --color-card-foreground: oklch(20% 0.02 300);
+
+  --color-popover: oklch(100% 0 0);
+  --color-popover-foreground: oklch(20% 0.02 300);
+
+  --color-primary: oklch(55% 0.25 300);
+  --color-primary-foreground: oklch(98% 0.01 300);
+
+  --color-secondary: oklch(92% 0.03 300);
+  --color-secondary-foreground: oklch(25% 0.04 300);
+
+  --color-muted: oklch(95% 0.02 300);
+  --color-muted-foreground: oklch(50% 0.03 300);
+
+  --color-accent: oklch(90% 0.05 300);
+  --color-accent-foreground: oklch(25% 0.04 300);
+
+  --color-destructive: oklch(62.8% 0.2575 29.23);
+  --color-destructive-foreground: oklch(98% 0.01 300);
+
+  --color-border: oklch(88% 0.02 300);
+  --color-input: oklch(88% 0.02 300);
+  --color-ring: oklch(55% 0.25 300);
+
+  --radius: 0.75rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  @theme {
+    --color-background: oklch(12% 0.03 300);
+    --color-foreground: oklch(95% 0.01 300);
+
+    --color-card: oklch(15% 0.03 300);
+    --color-card-foreground: oklch(95% 0.01 300);
+
+    --color-popover: oklch(15% 0.03 300);
+    --color-popover-foreground: oklch(95% 0.01 300);
+
+    --color-primary: oklch(65% 0.25 300);
+    --color-primary-foreground: oklch(12% 0.03 300);
+
+    --color-secondary: oklch(25% 0.05 300);
+    --color-secondary-foreground: oklch(95% 0.01 300);
+
+    --color-muted: oklch(22% 0.04 300);
+    --color-muted-foreground: oklch(65% 0.03 300);
+
+    --color-accent: oklch(28% 0.06 300);
+    --color-accent-foreground: oklch(95% 0.01 300);
+
+    --color-destructive: oklch(50% 0.22 29.68);
+    --color-destructive-foreground: oklch(95% 0.01 300);
+
+    --color-border: oklch(25% 0.05 300);
+    --color-input: oklch(25% 0.05 300);
+    --color-ring: oklch(65% 0.25 300);
+  }
+}
+
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
